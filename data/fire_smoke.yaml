@@ -1,0 +1,10 @@
+path: data/humo_v2
+
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: smoke
+  1: fire
+
